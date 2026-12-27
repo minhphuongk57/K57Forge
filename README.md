@@ -1,5 +1,7 @@
 # K57Forge
 
+**[k57forge.vercel.app](https://k57forge.vercel.app)**
+
 **Discover. Customize. Build.** An open-source library of 48 experimental interface parts, with a Studio to change them in the browser and take the source with you.
 
 ![The K57Forge homepage: a brushed steel plate that glows where the pointer heats it](public/og.png)
@@ -17,7 +19,7 @@ There is no account, database or tracking. Favourites stay in your browser.
 Copy the code from any item page, or install it with the shadcn CLI:
 
 ```bash
-npx shadcn@latest add https://YOUR-K57FORGE-SITE/r/peel-card.json
+npx shadcn@latest add https://k57forge.vercel.app/r/peel-card.json
 ```
 
 Items need React 19 and Tailwind CSS 4. Each is one file with no imports from this project. Some use `motion`, `three` or `@react-three/fiber`, and the item page lists what to install.
