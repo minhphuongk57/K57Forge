@@ -1,0 +1,22 @@
+{
+  "name": "Width Wave",
+  "kind": "kinetic type",
+  "description": "A line of variable type that swells under the pointer, letter by letter, and breathes when left alone.",
+  "tags": ["variable font", "kinetic", "headline", "width axis"],
+  "tech": ["react", "css"],
+  "effects": ["cursor", "ambient"],
+  "featured": true,
+  "backdrop": "#f3dbe2",
+  "a11y": "Read as one word. With reduced motion the wave stays still until you point at it.",
+  "credits": [{ "name": "Anybody typeface by Etcetera Type Company", "license": "SIL OFL 1.1", "url": "https://github.com/etceteratype/Anybody" }],
+  "controls": [
+    { "prop": "text", "label": "Text", "type": "text", "group": "content" },
+    { "prop": "color", "label": "Resting colour", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Peak colour", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 40, "max": 300, "step": 2, "unit": "px" },
+    { "prop": "narrow", "label": "Narrowest", "type": "range", "group": "type", "min": 50, "max": 150, "step": 1 },
+    { "prop": "wide", "label": "Widest", "type": "range", "group": "type", "min": 50, "max": 150, "step": 1 },
+    { "prop": "reach", "label": "Reach", "type": "range", "group": "motion", "min": 0.5, "max": 6, "step": 0.1 },
+    { "prop": "idle", "label": "Idle speed", "type": "range", "group": "motion", "min": 0, "max": 6, "step": 0.1 }
+  ]
+}

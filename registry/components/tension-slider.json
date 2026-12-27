@@ -1,0 +1,21 @@
+{
+  "name": "Tension Slider",
+  "kind": "slider",
+  "description": "A range input drawn as a taut string. Grab the handle and it bends; let go and it rings.",
+  "tags": ["slider", "range", "input", "spring", "string"],
+  "tech": ["react", "svg"],
+  "effects": ["drag", "press"],
+  "featured": true,
+  "backdrop": "#f3e4cd",
+  "a11y": "A native range input sits on top of the drawing, so arrow keys, Home, End and screen readers work as usual.",
+  "controls": [
+    { "prop": "label", "label": "Label", "type": "text", "group": "content" },
+    { "prop": "value", "label": "Start value", "type": "range", "group": "content", "min": 0, "max": 100, "step": 1 },
+    { "prop": "accent", "label": "Handle", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "width", "label": "Width", "type": "range", "group": "layout", "min": 220, "max": 640, "step": 10, "unit": "px" },
+    { "prop": "stroke", "label": "String", "type": "range", "group": "surface", "min": 1, "max": 9, "step": 0.5, "unit": "px" },
+    { "prop": "tension", "label": "Bend", "type": "range", "group": "motion", "min": 8, "max": 80, "step": 1, "unit": "px" },
+    { "prop": "ring", "label": "Ring", "type": "range", "group": "motion", "min": 0, "max": 1, "step": 0.05 }
+  ]
+}

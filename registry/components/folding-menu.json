@@ -1,0 +1,22 @@
+{
+  "name": "Folding Menu",
+  "kind": "dropdown",
+  "description": "A dropdown that unfolds panel by panel like a paper map, and folds back up when you leave.",
+  "tags": ["dropdown", "menu", "3d", "stagger"],
+  "tech": ["react", "motion"],
+  "effects": ["press", "3d"],
+  "layout": "top",
+  "poster": "open",
+  "backdrop": "#f2efe4",
+  "a11y": "Menu button pattern: focus moves in on open, arrows and first letters move between items, Escape returns.",
+  "controls": [
+    { "prop": "label", "label": "Label", "type": "text", "group": "content" },
+    { "prop": "surface", "label": "Panel", "type": "color", "group": "color" },
+    { "prop": "shade", "label": "Panel shade", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Button", "type": "color", "group": "color" },
+    { "prop": "width", "label": "Width", "type": "range", "group": "layout", "min": 180, "max": 420, "step": 5, "unit": "px" },
+    { "prop": "rowHeight", "label": "Row height", "type": "range", "group": "layout", "min": 36, "max": 80, "step": 1, "unit": "px" },
+    { "prop": "stagger", "label": "Unfold delay", "type": "range", "group": "motion", "min": 0, "max": 0.2, "step": 0.005, "unit": "s" }
+  ]
+}

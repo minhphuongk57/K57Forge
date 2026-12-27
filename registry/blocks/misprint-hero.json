@@ -1,0 +1,25 @@
+{
+  "name": "Misprint Hero",
+  "kind": "hero",
+  "description": "A headline printed in two colour plates that sit out of register. Reach for a button and they snap into place.",
+  "tags": ["hero", "risograph", "print", "headline", "blend mode"],
+  "tech": ["css"],
+  "effects": ["hover", "entrance"],
+  "static": true,
+  "layout": "fill",
+  "featured": true,
+  "a11y": "The heading is read once. Both plates are hidden from assistive technology.",
+  "controls": [
+    { "prop": "title", "label": "Headline", "type": "text", "group": "content" },
+    { "prop": "body", "label": "Body", "type": "text", "group": "content" },
+    { "prop": "primary", "label": "Primary action", "type": "text", "group": "content" },
+    { "prop": "secondary", "label": "Secondary action", "type": "text", "group": "content" },
+    { "prop": "plateA", "label": "Plate one", "type": "color", "group": "color" },
+    { "prop": "plateB", "label": "Plate two", "type": "color", "group": "color" },
+    { "prop": "paper", "label": "Paper", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Headline size", "type": "range", "group": "type", "min": 60, "max": 200, "step": 2, "unit": "px" },
+    { "prop": "offset", "label": "Misregister", "type": "range", "group": "motion", "min": 0, "max": 30, "step": 1, "unit": "px" },
+    { "prop": "duration", "label": "Entrance", "type": "range", "group": "motion", "min": 200, "max": 2400, "step": 50, "unit": "ms" }
+  ]
+}

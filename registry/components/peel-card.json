@@ -1,0 +1,23 @@
+{
+  "name": "Peel Card",
+  "kind": "card",
+  "description": "The corner lifts like a sticker and shows a link printed on the layer underneath.",
+  "tags": ["card", "sticker", "reveal", "corner"],
+  "tech": ["css"],
+  "effects": ["hover"],
+  "static": true,
+  "backdrop": "#b9c9a8",
+  "a11y": "The hidden link is a real link. Focusing it with the keyboard peels the corner.",
+  "controls": [
+    { "prop": "title", "label": "Title", "type": "text", "group": "content" },
+    { "prop": "body", "label": "Body", "type": "text", "group": "content" },
+    { "prop": "secret", "label": "Underneath", "type": "text", "group": "content" },
+    { "prop": "face", "label": "Face", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Face ink", "type": "color", "group": "color" },
+    { "prop": "under", "label": "Under layer", "type": "color", "group": "color" },
+    { "prop": "underInk", "label": "Under ink", "type": "color", "group": "color" },
+    { "prop": "width", "label": "Width", "type": "range", "group": "layout", "min": 240, "max": 440, "step": 4, "unit": "px" },
+    { "prop": "peel", "label": "Peel size", "type": "range", "group": "motion", "min": 90, "max": 240, "step": 5, "unit": "px" },
+    { "prop": "duration", "label": "Peel time", "type": "range", "group": "motion", "min": 100, "max": 1600, "step": 20, "unit": "ms" }
+  ]
+}

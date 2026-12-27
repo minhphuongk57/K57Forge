@@ -1,0 +1,24 @@
+{
+  "name": "Leader Tooltip",
+  "kind": "tooltip",
+  "description": "A tooltip drawn like the callout on a technical drawing: dot, leader line, then the note.",
+  "tags": ["tooltip", "annotation", "callout", "definition"],
+  "tech": ["css", "svg"],
+  "effects": ["hover"],
+  "static": true,
+  "layout": "low",
+  "poster": "hover",
+  "backdrop": "#f1f0ea",
+  "a11y": "Opens on hover and on keyboard focus. The note is part of the text, so screen readers read it in place.",
+  "controls": [
+    { "prop": "term", "label": "Term", "type": "text", "group": "content" },
+    { "prop": "title", "label": "Note title", "type": "text", "group": "content" },
+    { "prop": "note", "label": "Note", "type": "text", "group": "content" },
+    { "prop": "accent", "label": "Line", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "paper", "label": "Note paper", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 16, "max": 96, "step": 1, "unit": "px" },
+    { "prop": "lead", "label": "Line length", "type": "range", "group": "layout", "min": 30, "max": 140, "step": 2, "unit": "px" },
+    { "prop": "duration", "label": "Draw time", "type": "range", "group": "motion", "min": 100, "max": 1500, "step": 20, "unit": "ms" }
+  ]
+}

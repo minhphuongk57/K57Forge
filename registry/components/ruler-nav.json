@@ -1,0 +1,19 @@
+{
+  "name": "Ruler Nav",
+  "kind": "navigation",
+  "description": "Section navigation drawn as a ruler. Marks stretch toward the pointer and the labels ride on them.",
+  "tags": ["navigation", "sidebar", "table of contents", "proximity"],
+  "tech": ["react", "css"],
+  "effects": ["cursor", "hover"],
+  "backdrop": "#f6e9ec",
+  "a11y": "A labelled nav of plain links with aria-current. The stretch is decoration only.",
+  "controls": [
+    { "prop": "accent", "label": "Current", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 12, "max": 32, "step": 1, "unit": "px" },
+    { "prop": "gap", "label": "Mark spacing", "type": "range", "group": "layout", "min": 6, "max": 24, "step": 1, "unit": "px" },
+    { "prop": "subdivisions", "label": "Marks between", "type": "range", "group": "layout", "min": 1, "max": 9, "step": 1 },
+    { "prop": "length", "label": "Stretch", "type": "range", "group": "motion", "min": 16, "max": 160, "step": 4, "unit": "px" },
+    { "prop": "reach", "label": "Pointer reach", "type": "range", "group": "motion", "min": 30, "max": 240, "step": 5, "unit": "px" }
+  ]
+}

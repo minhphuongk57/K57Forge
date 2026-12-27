@@ -1,0 +1,23 @@
+{
+  "name": "Magazine Spread",
+  "kind": "editorial layout",
+  "description": "A long-read layout with a drop cap, real columns and a pull quote. It adapts to its container, not the window.",
+  "tags": ["editorial", "article", "drop cap", "columns", "serif"],
+  "tech": ["css"],
+  "effects": ["none"],
+  "static": true,
+  "layout": "fill",
+  "a11y": "Reading order matches the visual order at every width.",
+  "controls": [
+    { "prop": "title", "label": "Title", "type": "text", "group": "content" },
+    { "prop": "standfirst", "label": "Standfirst", "type": "text", "group": "content" },
+    { "prop": "pull", "label": "Pull quote", "type": "text", "group": "content" },
+    { "prop": "byline", "label": "Byline", "type": "text", "group": "content" },
+    { "prop": "paper", "label": "Paper", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Accent", "type": "color", "group": "color" },
+    { "prop": "titleSize", "label": "Title size", "type": "range", "group": "type", "min": 60, "max": 220, "step": 2, "unit": "px" },
+    { "prop": "bodySize", "label": "Body size", "type": "range", "group": "type", "min": 14, "max": 24, "step": 1, "unit": "px" },
+    { "prop": "columns", "label": "Columns", "type": "range", "group": "layout", "min": 1, "max": 3, "step": 1 }
+  ]
+}

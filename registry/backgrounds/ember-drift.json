@@ -1,0 +1,20 @@
+{
+  "name": "Ember Drift",
+  "kind": "particles",
+  "description": "Sparks rising off a fire. Each one cools as it climbs, and moving the pointer fans the flames.",
+  "tags": ["particles", "fire", "canvas", "atmosphere"],
+  "tech": ["react", "canvas"],
+  "effects": ["ambient", "cursor"],
+  "layout": "fill",
+  "stage": "dark",
+  "a11y": "Decorative and hidden from assistive technology. Holds a single frame with reduced motion.",
+  "controls": [
+    { "prop": "dark", "label": "Dark", "type": "color", "group": "color" },
+    { "prop": "glow", "label": "Coals", "type": "color", "group": "color" },
+    { "prop": "spark", "label": "Sparks", "type": "color", "group": "color" },
+    { "prop": "count", "label": "Count", "type": "range", "group": "layout", "min": 20, "max": 500, "step": 10 },
+    { "prop": "size", "label": "Spark size", "type": "range", "group": "surface", "min": 0.6, "max": 8, "step": 0.2, "unit": "px" },
+    { "prop": "lift", "label": "Draught", "type": "range", "group": "motion", "min": 10, "max": 360, "step": 5 },
+    { "prop": "turbulence", "label": "Turbulence", "type": "range", "group": "motion", "min": 0, "max": 5, "step": 0.1 }
+  ]
+}

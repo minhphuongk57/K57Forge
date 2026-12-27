@@ -1,0 +1,64 @@
+/* Loaded only inside preview frames. It sees registry classes and nothing from the platform. */
+@import "tailwindcss" source(none);
+@source "../../registry";
+@source "../app/(preview)";
+
+@theme inline {
+  --font-sans: var(--font-body), system-ui, sans-serif;
+  --font-mono: var(--font-code), ui-monospace, monospace;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+.stage {
+  min-height: 100%;
+  background: #f3f4f4;
+  color: #15191c;
+}
+.stage[data-stage="dark"] {
+  background: #15191c;
+  color: #f1f3f3;
+}
+.stage[data-layout="center"],
+.stage[data-layout="top"],
+.stage[data-layout="low"],
+.stage[data-layout="wide"] {
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  padding: 2rem;
+}
+.stage[data-layout="top"] {
+  place-items: start center;
+  padding-top: 12svh;
+}
+.stage[data-layout="low"] {
+  align-items: center;
+  padding: 24svh 9rem 2rem 2rem;
+}
+.stage[data-layout="wide"] > * {
+  width: 100%;
+}
+.stage[data-layout="wide"] {
+  padding-inline: clamp(1rem, 5vw, 5rem);
+}
+/* Percentage heights need a definite parent, so full-bleed items get a real viewport height. */
+.stage[data-layout="fill"] {
+  height: 100svh;
+}
+.stage[data-layout="fill"] > :where(section, footer, article, div, main, canvas) {
+  min-height: 100svh;
+}
+.stage[data-layout="scroll"] {
+  display: grid;
+  min-height: 260svh;
+  align-items: center;
+}

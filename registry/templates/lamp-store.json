@@ -1,0 +1,23 @@
+{
+  "name": "Lamp Store",
+  "kind": "e-commerce",
+  "description": "A shop where the products do the lighting. Pull a cord to switch a lamp on, and the whole page brightens with it.",
+  "tags": ["e-commerce", "shop", "product grid", "basket"],
+  "tech": ["react", "svg", "css"],
+  "effects": ["press"],
+  "layout": "fill",
+  "stage": "dark",
+  "featured": true,
+  "a11y": "Lamps are toggle buttons. The basket is a native dialog, and additions are announced.",
+  "controls": [
+    { "prop": "brand", "label": "Brand", "type": "text", "group": "content" },
+    { "prop": "tagline", "label": "Tagline", "type": "text", "group": "content" },
+    { "prop": "currency", "label": "Currency", "type": "text", "group": "content" },
+    { "prop": "wall", "label": "Wall", "type": "color", "group": "color" },
+    { "prop": "shade", "label": "Shades", "type": "color", "group": "color" },
+    { "prop": "light", "label": "Light", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Text", "type": "color", "group": "color" },
+    { "prop": "glow", "label": "Glow", "type": "range", "group": "surface", "min": 0, "max": 1, "step": 0.05 },
+    { "prop": "duration", "label": "Warm-up", "type": "range", "group": "motion", "min": 0, "max": 2000, "step": 50, "unit": "ms" }
+  ]
+}

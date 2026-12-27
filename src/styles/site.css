@@ -1,0 +1,239 @@
+@import "tailwindcss" source(none);
+@source "../app/(site)";
+@source "../components";
+@source "../app/global-not-found.tsx";
+/* The homepage hero runs this registry item directly. */
+@source "../../registry/experimental/heat-plate.tsx";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* Steel, cold and hot. The seven temper colours are the oxide shades steel turns as it is heated. */
+:root {
+  color-scheme: light;
+  --bg: #dde2e4;
+  --surface: #ebeeef;
+  --raised: #fafbfb;
+  --ink: #14191c;
+  --muted: #485359;
+  --line: #b3bdc2;
+  --accent: #2144c0;
+  --on-accent: #ffffff;
+  --code: #14191c;
+
+  --t1: #dcbb62;
+  --t2: #c9882f;
+  --t3: #a4542c;
+  --t4: #853f74;
+  --t5: #51429f;
+  --t6: #2660c9;
+  --t7: #6d9db4;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #12171a;
+  --surface: #1a2125;
+  --raised: #232c31;
+  --ink: #e7ecee;
+  --muted: #a5b1b7;
+  --line: #3a464d;
+  --accent: #93b3ff;
+  --on-accent: #0c1430;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-raised: var(--raised);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --font-sans: var(--font-body), system-ui, sans-serif;
+  --font-display: var(--font-anybody), var(--font-body), sans-serif;
+  --font-mono: var(--font-code), ui-monospace, monospace;
+  --breakpoint-3xl: 112rem;
+}
+
+@layer base {
+  html {
+    scroll-padding-top: 5rem;
+    scrollbar-color: var(--line) transparent;
+  }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+  button,
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--t1);
+    color: #14191c;
+  }
+}
+
+@utility display {
+  font-family: var(--font-display);
+  font-stretch: var(--w, 88%);
+  font-weight: 640;
+  letter-spacing: -0.02em;
+  line-height: 0.95;
+}
+
+/* Letters that get hammered wider on hover. */
+@utility hammer {
+  transition: font-stretch 0.35s cubic-bezier(0.2, 1.4, 0.4, 1);
+  &:hover,
+  a:hover > &,
+  button:hover > & {
+    font-stretch: 125%;
+  }
+}
+
+@utility temper-edge {
+  background: linear-gradient(90deg, var(--t1), var(--t2), var(--t3), var(--t4), var(--t5), var(--t6), var(--t7));
+}
+
+/* Code colours: the readable end of the temper scale, per theme. */
+:root {
+  --code-foreground: var(--ink);
+  --code-background: transparent;
+  --code-token-constant: #8a4a10;
+  --code-token-string: #8a4a10;
+  --code-token-string-expression: #8a4a10;
+  --code-token-comment: #5a666c;
+  --code-token-keyword: #7a2f68;
+  --code-token-parameter: var(--ink);
+  --code-token-function: #1f4bb0;
+  --code-token-punctuation: #4a565c;
+  --code-token-link: #1f4bb0;
+}
+[data-theme="dark"] {
+  --code-token-constant: #e6b762;
+  --code-token-string: #e6b762;
+  --code-token-string-expression: #e6b762;
+  --code-token-comment: #91a0a7;
+  --code-token-keyword: #dd9acb;
+  --code-token-function: #9dbbff;
+  --code-token-punctuation: #a5b1b7;
+  --code-token-link: #9dbbff;
+}
+.code pre {
+  margin: 0;
+  background: transparent !important;
+  padding: 1.1rem 0;
+  font: 400 13px/1.65 var(--font-mono);
+  tab-size: 2;
+  min-width: max-content;
+}
+.code .line {
+  display: inline-block;
+  min-width: 100%;
+  padding-inline: 1.25rem;
+}
+.code .line.marked {
+  background: color-mix(in oklab, var(--t1) 28%, transparent);
+  box-shadow: inset 3px 0 0 var(--t2);
+}
+
+/* Range inputs drawn as machined sliders. */
+.slide {
+  appearance: none;
+  height: 24px;
+  width: 100%;
+  background: transparent;
+  cursor: ew-resize;
+}
+.slide::-webkit-slider-runnable-track {
+  height: 3px;
+  background: linear-gradient(90deg, var(--ink) var(--at, 50%), var(--line) 0);
+}
+.slide::-moz-range-track {
+  height: 3px;
+  background: linear-gradient(90deg, var(--ink) var(--at, 50%), var(--line) 0);
+}
+.slide::-webkit-slider-thumb {
+  appearance: none;
+  width: 9px;
+  height: 20px;
+  margin-top: -8.5px;
+  border-radius: 1px;
+  background: var(--ink);
+  box-shadow: 0 0 0 2px var(--surface);
+}
+.slide::-moz-range-thumb {
+  width: 9px;
+  height: 20px;
+  border: 0;
+  border-radius: 1px;
+  background: var(--ink);
+}
+
+.prose {
+  max-width: 68ch;
+  line-height: 1.7;
+}
+.prose h2 {
+  margin: 2.6em 0 0.6em;
+  font-size: 1.45rem;
+  font-weight: 650;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+.prose p,
+.prose ul,
+.prose ol {
+  margin: 0.9em 0;
+}
+.prose ul,
+.prose ol {
+  padding-left: 1.3em;
+  list-style: revert;
+}
+.prose li + li {
+  margin-top: 0.4em;
+}
+.prose a {
+  color: var(--accent);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.prose :not(pre) > code {
+  font: 0.88em var(--font-mono);
+  background: var(--surface);
+  padding: 0.15em 0.35em;
+}
+.prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95em;
+}
+.prose :is(th, td) {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.6em 1em 0.6em 0;
+  border-bottom: 1px solid var(--line);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    transition-duration: 1ms !important;
+    animation-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Latch Switch",
+  "kind": "switch",
+  "description": "A toggle built like a door latch. The bolt throws into its keeper and the key turns with it.",
+  "tags": ["switch", "toggle", "checkbox", "tactile"],
+  "tech": ["css"],
+  "effects": ["press"],
+  "static": true,
+  "backdrop": "#e9b9a4",
+  "a11y": "A native checkbox with the switch role, so it works in forms and with Space. No JavaScript.",
+  "controls": [
+    { "prop": "label", "label": "Accessible name", "type": "text", "group": "content" },
+    { "prop": "offText", "label": "Off text", "type": "text", "group": "content" },
+    { "prop": "onText", "label": "On text", "type": "text", "group": "content" },
+    { "prop": "defaultChecked", "label": "Starts on", "type": "boolean", "group": "content" },
+    { "prop": "accent", "label": "Key, when on", "type": "color", "group": "color" },
+    { "prop": "body", "label": "Housing", "type": "color", "group": "color" },
+    { "prop": "bolt", "label": "Bolt", "type": "color", "group": "color" },
+    { "prop": "size", "label": "Size", "type": "range", "group": "layout", "min": 28, "max": 120, "step": 2, "unit": "px" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 60, "step": 1, "unit": "px" },
+    { "prop": "duration", "label": "Throw time", "type": "range", "group": "motion", "min": 80, "max": 1200, "step": 20, "unit": "ms" }
+  ]
+}

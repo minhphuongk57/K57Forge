@@ -1,0 +1,22 @@
+{
+  "name": "Strike List",
+  "kind": "micro-interaction",
+  "description": "A checklist crossed off with a pen stroke. The tick lands first, then the line runs through the words.",
+  "tags": ["checklist", "todo", "hand-drawn", "checkbox"],
+  "tech": ["css", "svg"],
+  "effects": ["press"],
+  "static": true,
+  "backdrop": "#c9d6e8",
+  "a11y": "Native checkboxes with full-width labels. No JavaScript.",
+  "controls": [
+    { "prop": "heading", "label": "Heading", "type": "text", "group": "content" },
+    { "prop": "paper", "label": "Paper", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "pen", "label": "Pen", "type": "color", "group": "color" },
+    { "prop": "rule", "label": "Rules", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 14, "max": 36, "step": 1, "unit": "px" },
+    { "prop": "width", "label": "Width", "type": "range", "group": "layout", "min": 300, "max": 640, "step": 10, "unit": "px" },
+    { "prop": "weight", "label": "Pen weight", "type": "range", "group": "surface", "min": 1, "max": 8, "step": 0.5, "unit": "px" },
+    { "prop": "duration", "label": "Stroke time", "type": "range", "group": "motion", "min": 80, "max": 1500, "step": 20, "unit": "ms" }
+  ]
+}

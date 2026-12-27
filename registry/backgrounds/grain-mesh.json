@@ -1,0 +1,20 @@
+{
+  "name": "Grain Mesh",
+  "kind": "mesh",
+  "description": "Three soft colour fields drifting under coarse paper grain. CSS and one inline SVG, no canvas.",
+  "tags": ["mesh", "gradient", "noise", "grain", "texture"],
+  "tech": ["css", "svg"],
+  "effects": ["ambient"],
+  "static": true,
+  "layout": "fill",
+  "a11y": "Decorative. The drift stops with reduced motion.",
+  "controls": [
+    { "prop": "base", "label": "Base", "type": "color", "group": "color" },
+    { "prop": "first", "label": "Field one", "type": "color", "group": "color" },
+    { "prop": "second", "label": "Field two", "type": "color", "group": "color" },
+    { "prop": "third", "label": "Field three", "type": "color", "group": "color" },
+    { "prop": "spread", "label": "Spread", "type": "range", "group": "layout", "min": 40, "max": 160, "step": 1, "unit": "%" },
+    { "prop": "grain", "label": "Grain", "type": "range", "group": "surface", "min": 0, "max": 1, "step": 0.02 },
+    { "prop": "drift", "label": "Drift time", "type": "range", "group": "motion", "min": 3, "max": 60, "step": 1, "unit": "s" }
+  ]
+}

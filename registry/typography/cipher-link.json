@@ -1,0 +1,21 @@
+{
+  "name": "Cipher Link",
+  "kind": "text reveal",
+  "description": "A link that decodes itself on arrival, then re-encodes into a second message when you hover or focus it.",
+  "tags": ["scramble", "decode", "link", "monospace"],
+  "tech": ["react", "css"],
+  "effects": ["hover", "entrance"],
+  "replay": true,
+  "backdrop": "#d5e8d8",
+  "a11y": "The accessible name never scrambles. With reduced motion the text swaps at once.",
+  "controls": [
+    { "prop": "text", "label": "Text", "type": "text", "group": "content" },
+    { "prop": "alternate", "label": "On hover", "type": "text", "group": "content" },
+    { "prop": "glyphs", "label": "Noise glyphs", "type": "text", "group": "content" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "noise", "label": "Noise", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 16, "max": 96, "step": 1, "unit": "px" },
+    { "prop": "duration", "label": "Sweep time", "type": "range", "group": "motion", "min": 100, "max": 3000, "step": 20, "unit": "ms" },
+    { "prop": "churn", "label": "Churn", "type": "range", "group": "motion", "min": 1, "max": 20, "step": 1 }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Tumbler Loader",
+  "kind": "loader",
+  "description": "Eight cells turn in sequence around an empty centre, like the pins of a lock being picked.",
+  "tags": ["loader", "spinner", "progress", "status"],
+  "tech": ["css"],
+  "effects": ["ambient"],
+  "static": true,
+  "backdrop": "#ece4f1",
+  "a11y": "Announced as a status with a label. With reduced motion the cells fade instead of turning.",
+  "controls": [
+    { "prop": "label", "label": "Accessible name", "type": "text", "group": "content" },
+    { "prop": "from", "label": "First cell", "type": "color", "group": "color" },
+    { "prop": "to", "label": "Last cell", "type": "color", "group": "color" },
+    { "prop": "size", "label": "Size", "type": "range", "group": "layout", "min": 24, "max": 240, "step": 4, "unit": "px" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 40, "step": 1, "unit": "px" },
+    { "prop": "speed", "label": "Lap time", "type": "range", "group": "motion", "min": 0.6, "max": 5, "step": 0.1, "unit": "s" }
+  ]
+}

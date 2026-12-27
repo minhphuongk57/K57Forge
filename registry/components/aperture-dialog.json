@@ -1,0 +1,23 @@
+{
+  "name": "Aperture Dialog",
+  "kind": "modal",
+  "description": "A modal that opens like a lens from the button that called it, and closes back into the same spot.",
+  "tags": ["modal", "dialog", "confirm", "clip-path"],
+  "tech": ["react", "css"],
+  "effects": ["press", "entrance"],
+  "poster": "open",
+  "backdrop": "#f3f4f4",
+  "a11y": "Native dialog element: focus is trapped and returned, Escape closes it, and the safe choice is focused first.",
+  "controls": [
+    { "prop": "trigger", "label": "Button", "type": "text", "group": "content" },
+    { "prop": "title", "label": "Title", "type": "text", "group": "content" },
+    { "prop": "confirm", "label": "Confirm", "type": "text", "group": "content" },
+    { "prop": "cancel", "label": "Cancel", "type": "text", "group": "content" },
+    { "prop": "surface", "label": "Surface", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Confirm fill", "type": "color", "group": "color" },
+    { "prop": "width", "label": "Width", "type": "range", "group": "layout", "min": 320, "max": 720, "step": 10, "unit": "px" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 60, "step": 1, "unit": "px" },
+    { "prop": "duration", "label": "Opening time", "type": "range", "group": "motion", "min": 120, "max": 1600, "step": 20, "unit": "ms" }
+  ]
+}

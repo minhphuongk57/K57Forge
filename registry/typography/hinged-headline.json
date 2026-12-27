@@ -1,0 +1,23 @@
+{
+  "name": "Hinged Headline",
+  "kind": "heading",
+  "description": "A heading whose words drop and swing from their top edge, like signs hung on hooks.",
+  "tags": ["heading", "stagger", "spring", "words"],
+  "tech": ["react", "motion"],
+  "effects": ["entrance", "scroll", "3d"],
+  "replay": true,
+  "layout": "wide",
+  "backdrop": "#dbe6f3",
+  "a11y": "A real heading, read as one sentence. No swing with reduced motion.",
+  "controls": [
+    { "prop": "text", "label": "Text", "type": "text", "group": "content" },
+    { "prop": "highlight", "label": "Highlight words", "type": "text", "group": "content" },
+    { "prop": "color", "label": "Text", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Highlight", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 36, "max": 160, "step": 2, "unit": "px" },
+    { "prop": "lineHeight", "label": "Line height", "type": "range", "group": "type", "min": 0.8, "max": 1.5, "step": 0.01 },
+    { "prop": "tracking", "label": "Tracking", "type": "range", "group": "type", "min": -0.08, "max": 0.1, "step": 0.005, "unit": "em" },
+    { "prop": "stagger", "label": "Delay per word", "type": "range", "group": "motion", "min": 0, "max": 0.4, "step": 0.01, "unit": "s" },
+    { "prop": "damping", "label": "Damping", "type": "range", "group": "motion", "min": 2, "max": 30, "step": 1 }
+  ]
+}

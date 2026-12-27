@@ -1,0 +1,21 @@
+{
+  "name": "Passcode Field",
+  "kind": "input",
+  "description": "A one-time code input with animated cells. One real field sits behind them, so paste and SMS autofill work.",
+  "tags": ["input", "otp", "form", "verification"],
+  "tech": ["react", "css"],
+  "effects": ["press"],
+  "backdrop": "#f5f8f5",
+  "a11y": "A single labelled input. Errors are announced through a status region and do not rely on colour alone.",
+  "controls": [
+    { "prop": "label", "label": "Label", "type": "text", "group": "content" },
+    { "prop": "hint", "label": "Hint", "type": "text", "group": "content" },
+    { "prop": "length", "label": "Digits", "type": "range", "group": "content", "min": 4, "max": 8, "step": 1 },
+    { "prop": "accent", "label": "Accent", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "cell", "label": "Cell", "type": "color", "group": "color" },
+    { "prop": "size", "label": "Cell size", "type": "range", "group": "layout", "min": 36, "max": 90, "step": 2, "unit": "px" },
+    { "prop": "gap", "label": "Gap", "type": "range", "group": "layout", "min": 0, "max": 24, "step": 1, "unit": "px" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 45, "step": 1, "unit": "px" }
+  ]
+}

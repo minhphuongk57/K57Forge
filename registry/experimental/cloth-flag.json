@@ -1,0 +1,20 @@
+{
+  "name": "Cloth Flag",
+  "kind": "physics",
+  "description": "Cloth on a pole, simulated thread by thread and lit by its own folds. Grab it anywhere and pull.",
+  "tags": ["cloth", "physics", "verlet", "canvas", "simulation"],
+  "tech": ["react", "canvas"],
+  "effects": ["drag", "ambient"],
+  "layout": "fill",
+  "a11y": "Exposed as a labelled image. With reduced motion the cloth only moves while you hold it.",
+  "controls": [
+    { "prop": "field", "label": "Field", "type": "color", "group": "color" },
+    { "prop": "emblem", "label": "Emblem", "type": "color", "group": "color" },
+    { "prop": "edge", "label": "Border", "type": "color", "group": "color" },
+    { "prop": "backdrop", "label": "Sky", "type": "color", "group": "color" },
+    { "prop": "threads", "label": "Threads", "type": "range", "group": "surface", "min": 14, "max": 56, "step": 2 },
+    { "prop": "stiffness", "label": "Stiffness", "type": "range", "group": "surface", "min": 1, "max": 16, "step": 1 },
+    { "prop": "wind", "label": "Wind", "type": "range", "group": "motion", "min": 0, "max": 3, "step": 0.05 },
+    { "prop": "weight", "label": "Weight", "type": "range", "group": "motion", "min": 0, "max": 5, "step": 0.1 }
+  ]
+}

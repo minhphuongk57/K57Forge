@@ -1,0 +1,21 @@
+{
+  "name": "Louvre Reveal",
+  "kind": "scroll reveal",
+  "description": "Reveals an image, or anything else, through opening louvres the first time it scrolls into view.",
+  "tags": ["reveal", "image", "mask", "scroll", "blinds"],
+  "tech": ["react", "motion", "css"],
+  "effects": ["scroll", "entrance"],
+  "replay": true,
+  "backdrop": "#d4dbdc",
+  "a11y": "Content is in the page from the start. Reduced motion opens the louvres at once.",
+  "controls": [
+    { "prop": "cover", "label": "Louvres", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Sample sun", "type": "color", "group": "color" },
+    { "prop": "width", "label": "Width", "type": "range", "group": "layout", "min": 240, "max": 640, "step": 10, "unit": "px" },
+    { "prop": "slats", "label": "Slats", "type": "range", "group": "layout", "min": 2, "max": 30, "step": 1 },
+    { "prop": "angle", "label": "Angle", "type": "range", "group": "layout", "min": 0, "max": 180, "step": 5, "unit": "°" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 60, "step": 1, "unit": "px" },
+    { "prop": "duration", "label": "Opening time", "type": "range", "group": "motion", "min": 200, "max": 3000, "step": 50, "unit": "ms" },
+    { "prop": "drift", "label": "Drift", "type": "range", "group": "motion", "min": 0, "max": 200, "step": 5, "unit": "px" }
+  ]
+}

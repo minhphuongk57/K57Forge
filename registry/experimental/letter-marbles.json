@@ -1,0 +1,23 @@
+{
+  "name": "Letter Marbles",
+  "kind": "physics",
+  "description": "Every letter is a glass marble with real weight. Shove them around, or pick one up and throw it.",
+  "tags": ["physics", "gravity", "letters", "playful"],
+  "tech": ["react", "css"],
+  "effects": ["drag", "cursor", "entrance"],
+  "layout": "fill",
+  "replay": true,
+  "poster": "settle",
+  "a11y": "Read as one sentence. With reduced motion the marbles start at rest. The loop sleeps when nothing moves.",
+  "controls": [
+    { "prop": "text", "label": "Text", "type": "text", "group": "content" },
+    { "prop": "tray", "label": "Tray", "type": "color", "group": "color" },
+    { "prop": "first", "label": "Marble one", "type": "color", "group": "color" },
+    { "prop": "second", "label": "Marble two", "type": "color", "group": "color" },
+    { "prop": "third", "label": "Marble three", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Letters", "type": "color", "group": "color" },
+    { "prop": "size", "label": "Size", "type": "range", "group": "layout", "min": 40, "max": 150, "step": 2, "unit": "px" },
+    { "prop": "gravity", "label": "Gravity", "type": "range", "group": "motion", "min": 0, "max": 4, "step": 0.05 },
+    { "prop": "bounce", "label": "Bounce", "type": "range", "group": "motion", "min": 0, "max": 0.95, "step": 0.05 }
+  ]
+}
