@@ -1,0 +1,21 @@
+{
+  "name": "Split Flap",
+  "kind": "animated text",
+  "description": "A station departure board. Every cell turns through its whole drum to reach the next letter, like the real thing.",
+  "tags": ["split flap", "board", "text", "rotating words", "retro"],
+  "tech": ["react", "css"],
+  "effects": ["ambient", "3d"],
+  "backdrop": "#b9b2a3",
+  "a11y": "All messages are available as text. With reduced motion the letters change without flipping.",
+  "controls": [
+    { "prop": "messages", "label": "Messages, split by |", "type": "text", "group": "content" },
+    { "prop": "columns", "label": "Columns", "type": "range", "group": "layout", "min": 4, "max": 22, "step": 1 },
+    { "prop": "flap", "label": "Flap", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Letters", "type": "color", "group": "color" },
+    { "prop": "frame", "label": "Frame", "type": "color", "group": "color" },
+    { "prop": "size", "label": "Size", "type": "range", "group": "type", "min": 20, "max": 120, "step": 2, "unit": "px" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 16, "step": 1, "unit": "px" },
+    { "prop": "flipTime", "label": "Flip time", "type": "range", "group": "motion", "min": 25, "max": 200, "step": 5, "unit": "ms" },
+    { "prop": "hold", "label": "Hold", "type": "range", "group": "motion", "min": 1, "max": 12, "step": 0.2, "unit": "s" }
+  ]
+}

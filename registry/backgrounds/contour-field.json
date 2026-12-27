@@ -1,0 +1,21 @@
+{
+  "name": "Contour Field",
+  "kind": "shader",
+  "description": "A living topographic map. The pointer pushes up a hill and the contour lines flow around it.",
+  "tags": ["topographic", "map", "lines", "shader", "interactive"],
+  "tech": ["react", "webgl"],
+  "effects": ["ambient", "cursor"],
+  "layout": "fill",
+  "featured": true,
+  "a11y": "Decorative and hidden from assistive technology. Holds a single frame with reduced motion.",
+  "controls": [
+    { "prop": "paper", "label": "Lowland", "type": "color", "group": "color" },
+    { "prop": "line", "label": "Lines", "type": "color", "group": "color" },
+    { "prop": "peak", "label": "Peaks", "type": "color", "group": "color" },
+    { "prop": "levels", "label": "Levels", "type": "range", "group": "layout", "min": 4, "max": 48, "step": 1 },
+    { "prop": "scale", "label": "Terrain scale", "type": "range", "group": "layout", "min": 0.6, "max": 7, "step": 0.1 },
+    { "prop": "weight", "label": "Line weight", "type": "range", "group": "surface", "min": 0.3, "max": 4, "step": 0.1 },
+    { "prop": "hill", "label": "Pointer hill", "type": "range", "group": "motion", "min": -0.8, "max": 1.2, "step": 0.05 },
+    { "prop": "speed", "label": "Speed", "type": "range", "group": "motion", "min": 0, "max": 6, "step": 0.1 }
+  ]
+}

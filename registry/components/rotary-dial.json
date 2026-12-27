@@ -1,0 +1,20 @@
+{
+  "name": "Rotary Dial",
+  "kind": "slider",
+  "description": "A machined knob with lit graduations. It turns relative to your grip, so it never jumps to the pointer.",
+  "tags": ["knob", "dial", "slider", "input", "audio"],
+  "tech": ["react", "css"],
+  "effects": ["drag"],
+  "backdrop": "#e3ddd2",
+  "a11y": "Exposes the slider role with value text. Arrow keys, Page Up, Page Down, Home and End all work.",
+  "controls": [
+    { "prop": "label", "label": "Label", "type": "text", "group": "content" },
+    { "prop": "unit", "label": "Unit", "type": "text", "group": "content" },
+    { "prop": "value", "label": "Start value", "type": "range", "group": "content", "min": 0, "max": 1200, "step": 10 },
+    { "prop": "accent", "label": "Heat", "type": "color", "group": "color" },
+    { "prop": "metal", "label": "Metal", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Unlit marks", "type": "color", "group": "color" },
+    { "prop": "size", "label": "Size", "type": "range", "group": "layout", "min": 140, "max": 420, "step": 4, "unit": "px" },
+    { "prop": "ticks", "label": "Marks", "type": "range", "group": "layout", "min": 11, "max": 91, "step": 5 }
+  ]
+}

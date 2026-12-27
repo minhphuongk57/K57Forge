@@ -1,0 +1,21 @@
+{
+  "name": "Magnetic Button",
+  "kind": "button",
+  "description": "Leans toward the pointer, then floods with ink from the exact point where the pointer came in.",
+  "tags": ["button", "cta", "magnetic", "fill"],
+  "tech": ["react", "css"],
+  "effects": ["hover", "cursor", "press"],
+  "featured": true,
+  "backdrop": "#c4d0f2",
+  "a11y": "Native button. Keyboard focus gets the same fill as hover. The pull is off with reduced motion and on touch.",
+  "controls": [
+    { "prop": "label", "label": "Label", "type": "text", "group": "content" },
+    { "prop": "accent", "label": "Fill", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "paper", "label": "Paper", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 13, "max": 40, "step": 1, "unit": "px" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 60, "step": 1, "unit": "px" },
+    { "prop": "pull", "label": "Pull", "type": "range", "group": "motion", "min": 0, "max": 0.8, "step": 0.02 },
+    { "prop": "duration", "label": "Fill time", "type": "range", "group": "motion", "min": 150, "max": 1400, "step": 10, "unit": "ms" }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Desk Homepage",
+  "kind": "personal website",
+  "description": "A personal site laid out as papers on a desk. Visitors can shuffle them around while they read.",
+  "tags": ["personal site", "about", "draggable", "playful"],
+  "tech": ["react", "css", "svg"],
+  "effects": ["drag"],
+  "layout": "fill",
+  "a11y": "Every paper has a handle that moves it with the arrow keys. On small screens the papers become a simple list.",
+  "controls": [
+    { "prop": "name", "label": "Name", "type": "text", "group": "content" },
+    { "prop": "intro", "label": "Intro", "type": "text", "group": "content" },
+    { "prop": "now", "label": "Now", "type": "text", "group": "content" },
+    { "prop": "email", "label": "Email", "type": "text", "group": "content" },
+    { "prop": "desk", "label": "Desk", "type": "color", "group": "color" },
+    { "prop": "paper", "label": "Paper", "type": "color", "group": "color" },
+    { "prop": "note", "label": "Sticky note", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Links", "type": "color", "group": "color" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 30, "step": 1, "unit": "px" },
+    { "prop": "mess", "label": "Mess", "type": "range", "group": "layout", "min": 0, "max": 4, "step": 0.1 }
+  ]
+}

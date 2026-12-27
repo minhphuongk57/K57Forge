@@ -1,0 +1,19 @@
+{
+  "name": "Strata Stats",
+  "kind": "statistics",
+  "description": "Statistics as layers of ground. Each layer settles into place and its number counts up with it.",
+  "tags": ["statistics", "numbers", "counter", "impact"],
+  "tech": ["react", "motion"],
+  "effects": ["scroll", "entrance"],
+  "layout": "fill",
+  "a11y": "A definition list. Screen readers get the final numbers straight away, not the count.",
+  "controls": [
+    { "prop": "heading", "label": "Heading", "type": "text", "group": "content" },
+    { "prop": "top", "label": "Topsoil", "type": "color", "group": "color" },
+    { "prop": "bottom", "label": "Bedrock", "type": "color", "group": "color" },
+    { "prop": "paper", "label": "Sky", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "thickness", "label": "Layer height", "type": "range", "group": "layout", "min": 80, "max": 190, "step": 2, "unit": "px" },
+    { "prop": "duration", "label": "Count time", "type": "range", "group": "motion", "min": 0.2, "max": 4, "step": 0.1, "unit": "s" }
+  ]
+}

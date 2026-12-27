@@ -1,0 +1,21 @@
+{
+  "name": "Momentum Marquee",
+  "kind": "marquee",
+  "description": "A marquee with mass. Scroll and it speeds up, leans into the direction of travel, then coasts back down.",
+  "tags": ["marquee", "ticker", "velocity", "scroll"],
+  "tech": ["react", "motion"],
+  "effects": ["scroll", "ambient"],
+  "layout": "scroll",
+  "backdrop": "#f3ead6",
+  "a11y": "The phrase is read once. It stands still with reduced motion.",
+  "controls": [
+    { "prop": "text", "label": "Text", "type": "text", "group": "content" },
+    { "prop": "separator", "label": "Separator", "type": "text", "group": "content" },
+    { "prop": "band", "label": "Band", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 24, "max": 220, "step": 2, "unit": "px" },
+    { "prop": "speed", "label": "Resting speed", "type": "range", "group": "motion", "min": 0, "max": 40, "step": 1 },
+    { "prop": "boost", "label": "Scroll push", "type": "range", "group": "motion", "min": 0, "max": 20, "step": 0.5 },
+    { "prop": "lean", "label": "Lean", "type": "range", "group": "motion", "min": 0, "max": 45, "step": 1, "unit": "°" }
+  ]
+}

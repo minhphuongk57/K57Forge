@@ -1,0 +1,22 @@
+{
+  "name": "Contact Sheet Portfolio",
+  "kind": "portfolio",
+  "description": "A photographer’s portfolio as a strip of film. Choose a frame and it is circled in grease pencil, enlarged and captioned.",
+  "tags": ["portfolio", "photography", "gallery", "film"],
+  "tech": ["react", "motion", "svg"],
+  "effects": ["press", "scroll"],
+  "layout": "fill",
+  "stage": "dark",
+  "a11y": "The strip is a listbox with arrow keys, Home and End. The caption is announced when the frame changes.",
+  "controls": [
+    { "prop": "name", "label": "Name", "type": "text", "group": "content" },
+    { "prop": "role", "label": "Line", "type": "text", "group": "content" },
+    { "prop": "email", "label": "Email", "type": "text", "group": "content" },
+    { "prop": "film", "label": "Film base", "type": "color", "group": "color" },
+    { "prop": "edge", "label": "Edge print", "type": "color", "group": "color" },
+    { "prop": "marker", "label": "Grease pencil", "type": "color", "group": "color" },
+    { "prop": "tone", "label": "Photo tone", "type": "color", "group": "color" },
+    { "prop": "frameWidth", "label": "Frame width", "type": "range", "group": "layout", "min": 130, "max": 340, "step": 5, "unit": "px" },
+    { "prop": "gap", "label": "Gap", "type": "range", "group": "layout", "min": 4, "max": 40, "step": 1, "unit": "px" }
+  ]
+}

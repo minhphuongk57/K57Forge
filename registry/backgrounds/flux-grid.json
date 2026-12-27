@@ -1,0 +1,20 @@
+{
+  "name": "Flux Grid",
+  "kind": "grid",
+  "description": "A field of compass needles that swing toward the pointer as if it were a magnet, overshooting as they settle.",
+  "tags": ["grid", "canvas", "magnetic", "vector field", "interactive"],
+  "tech": ["react", "canvas"],
+  "effects": ["cursor", "ambient"],
+  "layout": "fill",
+  "a11y": "Decorative and hidden from assistive technology. With reduced motion needles point without swinging.",
+  "controls": [
+    { "prop": "field", "label": "Field", "type": "color", "group": "color" },
+    { "prop": "needle", "label": "Needle", "type": "color", "group": "color" },
+    { "prop": "charged", "label": "Charged", "type": "color", "group": "color" },
+    { "prop": "spacing", "label": "Spacing", "type": "range", "group": "layout", "min": 18, "max": 80, "step": 1, "unit": "px" },
+    { "prop": "length", "label": "Needle length", "type": "range", "group": "layout", "min": 6, "max": 70, "step": 1, "unit": "px" },
+    { "prop": "weight", "label": "Weight", "type": "range", "group": "surface", "min": 1, "max": 9, "step": 0.5, "unit": "px" },
+    { "prop": "reach", "label": "Reach", "type": "range", "group": "motion", "min": 80, "max": 700, "step": 10, "unit": "px" },
+    { "prop": "damping", "label": "Damping", "type": "range", "group": "motion", "min": 0.02, "max": 0.4, "step": 0.01 }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Matcap Knot",
+  "kind": "3d object",
+  "description": "A solid knot you can pick up and throw into a spin. A small painted sphere shades it, so the scene needs no lights.",
+  "tags": ["3d", "three.js", "matcap", "drag", "object"],
+  "tech": ["react", "three", "webgl"],
+  "effects": ["drag", "3d", "ambient"],
+  "layout": "fill",
+  "a11y": "Exposed as a labelled image. It does not turn by itself with reduced motion, but you can still drag it.",
+  "controls": [
+    { "prop": "light", "label": "Highlight", "type": "color", "group": "color" },
+    { "prop": "body", "label": "Body", "type": "color", "group": "color" },
+    { "prop": "shade", "label": "Shade", "type": "color", "group": "color" },
+    { "prop": "backdrop", "label": "Backdrop", "type": "color", "group": "color" },
+    { "prop": "p", "label": "Turns around", "type": "range", "group": "layout", "min": 1, "max": 7, "step": 1 },
+    { "prop": "q", "label": "Turns through", "type": "range", "group": "layout", "min": 1, "max": 9, "step": 1 },
+    { "prop": "tube", "label": "Thickness", "type": "range", "group": "surface", "min": 0.06, "max": 0.55, "step": 0.01 },
+    { "prop": "sides", "label": "Sides", "type": "range", "group": "surface", "min": 3, "max": 40, "step": 1 },
+    { "prop": "spin", "label": "Spin", "type": "range", "group": "motion", "min": 0, "max": 12, "step": 0.1 }
+  ]
+}

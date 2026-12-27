@@ -1,0 +1,21 @@
+{
+  "name": "Ribbon Text",
+  "kind": "text on a path",
+  "description": "Text running along a ribbon that sags and waves, and gets tugged about by the pointer.",
+  "tags": ["svg", "text path", "ribbon", "marquee"],
+  "tech": ["react", "svg"],
+  "effects": ["cursor", "ambient"],
+  "layout": "wide",
+  "backdrop": "#fbe6d9",
+  "a11y": "Exposed as one labelled image. The ribbon holds still with reduced motion.",
+  "controls": [
+    { "prop": "text", "label": "Text", "type": "text", "group": "content" },
+    { "prop": "ribbon", "label": "Ribbon", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 24, "max": 120, "step": 2, "unit": "px" },
+    { "prop": "thickness", "label": "Ribbon width", "type": "range", "group": "surface", "min": 0, "max": 220, "step": 2, "unit": "px" },
+    { "prop": "wave", "label": "Wave", "type": "range", "group": "motion", "min": 0, "max": 180, "step": 2 },
+    { "prop": "tug", "label": "Pointer tug", "type": "range", "group": "motion", "min": 0, "max": 280, "step": 5 },
+    { "prop": "speed", "label": "Speed", "type": "range", "group": "motion", "min": 0, "max": 5, "step": 0.1 }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Swatch Trail",
+  "kind": "cursor effect",
+  "description": "The pointer deals paint swatches as it moves. They land with a spin, rest a moment, then fall away.",
+  "tags": ["cursor", "trail", "playful", "images"],
+  "tech": ["react", "css"],
+  "effects": ["cursor"],
+  "layout": "fill",
+  "poster": "sweep",
+  "a11y": "Decorative and hidden from assistive technology. Swatches only fade with reduced motion.",
+  "controls": [
+    { "prop": "prompt", "label": "Prompt", "type": "text", "group": "content" },
+    { "prop": "surface", "label": "Table", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "first", "label": "Swatch one", "type": "color", "group": "color" },
+    { "prop": "second", "label": "Swatch two", "type": "color", "group": "color" },
+    { "prop": "third", "label": "Swatch three", "type": "color", "group": "color" },
+    { "prop": "size", "label": "Size", "type": "range", "group": "layout", "min": 50, "max": 260, "step": 5, "unit": "px" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 60, "step": 1, "unit": "px" },
+    { "prop": "spacing", "label": "Spacing", "type": "range", "group": "motion", "min": 20, "max": 240, "step": 5, "unit": "px" },
+    { "prop": "life", "label": "Rest time", "type": "range", "group": "motion", "min": 100, "max": 4000, "step": 50, "unit": "ms" },
+    { "prop": "throwing", "label": "Throw", "type": "range", "group": "motion", "min": 0, "max": 2, "step": 0.05 }
+  ]
+}

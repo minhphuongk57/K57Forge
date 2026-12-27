@@ -1,0 +1,20 @@
+{
+  "name": "Ink Wipe",
+  "kind": "transition",
+  "description": "A view transition. Ink floods up with a curved front, the view swaps while covered, and the ink drains off.",
+  "tags": ["transition", "page", "wipe", "svg"],
+  "tech": ["react", "motion", "svg"],
+  "effects": ["press"],
+  "layout": "fill",
+  "poster": "click-mid",
+  "a11y": "Real buttons with aria-current. Reduced motion swaps the view with no wipe.",
+  "controls": [
+    { "prop": "first", "label": "View one", "type": "color", "group": "color" },
+    { "prop": "second", "label": "View two", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Text", "type": "color", "group": "color" },
+    { "prop": "wipe", "label": "Wipe", "type": "color", "group": "color" },
+    { "prop": "fontSize", "label": "Text size", "type": "range", "group": "type", "min": 48, "max": 180, "step": 2, "unit": "px" },
+    { "prop": "bulge", "label": "Bulge", "type": "range", "group": "motion", "min": 0, "max": 90, "step": 1 },
+    { "prop": "duration", "label": "Flood time", "type": "range", "group": "motion", "min": 0.15, "max": 2, "step": 0.05, "unit": "s" }
+  ]
+}

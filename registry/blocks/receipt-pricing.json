@@ -1,0 +1,23 @@
+{
+  "name": "Receipt Pricing",
+  "kind": "pricing",
+  "description": "Pricing as a till receipt. Every option you switch on is printed onto the slip and the total adds up.",
+  "tags": ["pricing", "plans", "calculator", "checkout"],
+  "tech": ["react", "motion"],
+  "effects": ["press"],
+  "layout": "fill",
+  "featured": true,
+  "a11y": "Native checkboxes in a fieldset. The total is announced when it changes.",
+  "controls": [
+    { "prop": "heading", "label": "Heading", "type": "text", "group": "content" },
+    { "prop": "body", "label": "Body", "type": "text", "group": "content" },
+    { "prop": "action", "label": "Action", "type": "text", "group": "content" },
+    { "prop": "currency", "label": "Currency", "type": "text", "group": "content" },
+    { "prop": "basePrice", "label": "Base price", "type": "range", "group": "content", "min": 0, "max": 99, "step": 1 },
+    { "prop": "yearlyDiscount", "label": "Yearly discount", "type": "range", "group": "content", "min": 0, "max": 50, "step": 1, "unit": "%" },
+    { "prop": "table", "label": "Counter", "type": "color", "group": "color" },
+    { "prop": "paper", "label": "Receipt", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Action", "type": "color", "group": "color" }
+  ]
+}

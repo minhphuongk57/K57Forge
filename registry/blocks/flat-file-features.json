@@ -1,0 +1,20 @@
+{
+  "name": "Flat File Features",
+  "kind": "features",
+  "description": "Product features filed in a plan chest. One drawer slides open at a time, using nothing but details elements.",
+  "tags": ["features", "accordion", "drawers", "details"],
+  "tech": ["css"],
+  "effects": ["press"],
+  "static": true,
+  "layout": "fill",
+  "a11y": "Native details and summary with a shared name, so it is an exclusive accordion without JavaScript.",
+  "controls": [
+    { "prop": "heading", "label": "Heading", "type": "text", "group": "content" },
+    { "prop": "cabinet", "label": "Cabinet", "type": "color", "group": "color" },
+    { "prop": "lining", "label": "Lining", "type": "color", "group": "color" },
+    { "prop": "handle", "label": "Handles", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "depth", "label": "Drawer depth", "type": "range", "group": "layout", "min": 180, "max": 420, "step": 5, "unit": "px" },
+    { "prop": "duration", "label": "Slide time", "type": "range", "group": "motion", "min": 100, "max": 1500, "step": 20, "unit": "ms" }
+  ]
+}

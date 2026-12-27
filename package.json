@@ -1,0 +1,55 @@
+{
+  "name": "k57forge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An open-source library and studio for experimental frontend components. Discover, customize, build.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "registry": "node scripts/build-registry.mjs",
+    "posters": "node scripts/capture-posters.mjs",
+    "predev": "npm run registry",
+    "dev": "next dev",
+    "prebuild": "npm run registry",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "npm run registry && next typegen && tsc --noEmit",
+    "test": "npm run registry && vitest run",
+    "test:e2e": "playwright test",
+    "check:exports": "node scripts/check-exports.mjs",
+    "check:privacy": "node scripts/check-privacy.mjs",
+    "check": "npm run lint && npm run typecheck && npm run test && npm run build"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@shikijs/langs": "^4.8.2",
+    "@shikijs/themes": "^4.8.2",
+    "fflate": "^0.8.4",
+    "lucide-react": "^1.96.0",
+    "motion": "^15.0.3",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "shiki": "^4.8.2",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/turbopack": "^4.3.5",
+    "@types/node": "^22.20.8",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "^16.5.3",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

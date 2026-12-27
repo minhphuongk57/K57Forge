@@ -1,0 +1,22 @@
+{
+  "name": "Greenhouse Dashboard",
+  "kind": "dashboard",
+  "description": "A dashboard shaped like the place it describes. The floor plan is the navigation, and dry beds ask for water.",
+  "tags": ["dashboard", "monitoring", "floor plan", "chart"],
+  "tech": ["react", "svg"],
+  "effects": ["press", "hover"],
+  "layout": "fill",
+  "a11y": "Dry beds are marked with text and an icon as well as a level. The chart has a title and a table view.",
+  "controls": [
+    { "prop": "site", "label": "Site", "type": "text", "group": "content" },
+    { "prop": "dry", "label": "Dry below", "type": "range", "group": "content", "min": 10, "max": 70, "step": 1, "unit": "%" },
+    { "prop": "low", "label": "Target from", "type": "range", "group": "content", "min": 5, "max": 22, "step": 1, "unit": "°C" },
+    { "prop": "high", "label": "Target to", "type": "range", "group": "content", "min": 23, "max": 35, "step": 1, "unit": "°C" },
+    { "prop": "canvas", "label": "Canvas", "type": "color", "group": "color" },
+    { "prop": "panel", "label": "Panels", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "leaf", "label": "Leaf", "type": "color", "group": "color" },
+    { "prop": "line", "label": "Temperature", "type": "color", "group": "color" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 28, "step": 1, "unit": "px" }
+  ]
+}

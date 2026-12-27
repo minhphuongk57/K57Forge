@@ -1,0 +1,22 @@
+{
+  "name": "Heat Plate",
+  "kind": "material",
+  "description": "A brushed steel plate you heat with the pointer. It glows, then keeps the straw, purple and blue of tempered steel.",
+  "tags": ["metal", "steel", "simulation", "shader", "wordmark"],
+  "tech": ["react", "webgl"],
+  "effects": ["cursor", "ambient"],
+  "layout": "fill",
+  "featured": true,
+  "a11y": "Exposed as an image labelled with its text. With reduced motion it only changes where you touch it.",
+  "controls": [
+    { "prop": "text", "label": "Stamped text", "type": "text", "group": "content" },
+    { "prop": "steel", "label": "Steel", "type": "color", "group": "color" },
+    { "prop": "glow", "label": "Glow", "type": "color", "group": "color" },
+    { "prop": "fontWeight", "label": "Weight", "type": "range", "group": "type", "min": 300, "max": 900, "step": 100 },
+    { "prop": "brushing", "label": "Brushing", "type": "range", "group": "surface", "min": 0, "max": 2, "step": 0.05 },
+    { "prop": "stamp", "label": "Stamp depth", "type": "range", "group": "surface", "min": 0, "max": 2.5, "step": 0.05 },
+    { "prop": "heat", "label": "Torch power", "type": "range", "group": "motion", "min": 0.1, "max": 3, "step": 0.05 },
+    { "prop": "torch", "label": "Torch size", "type": "range", "group": "motion", "min": 0.03, "max": 0.4, "step": 0.01 },
+    { "prop": "memory", "label": "Colour memory", "type": "range", "group": "motion", "min": 1, "max": 60, "step": 1, "unit": "s" }
+  ]
+}

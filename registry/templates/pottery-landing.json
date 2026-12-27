@@ -1,0 +1,24 @@
+{
+  "name": "Pottery Landing",
+  "kind": "landing page",
+  "description": "A landing page for a small school or studio: one offer, three courses on a shelf, and the questions people really ask.",
+  "tags": ["landing page", "small business", "courses", "local"],
+  "tech": ["css", "svg"],
+  "effects": ["hover"],
+  "static": true,
+  "layout": "fill",
+  "a11y": "Landmarks, one h1, native details for questions. Works without JavaScript.",
+  "controls": [
+    { "prop": "brand", "label": "Brand", "type": "text", "group": "content" },
+    { "prop": "headline", "label": "Headline", "type": "text", "group": "content" },
+    { "prop": "intro", "label": "Intro", "type": "text", "group": "content" },
+    { "prop": "action", "label": "Action", "type": "text", "group": "content" },
+    { "prop": "clay", "label": "Clay", "type": "color", "group": "color" },
+    { "prop": "glaze", "label": "Glaze", "type": "color", "group": "color" },
+    { "prop": "slip", "label": "Slip", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "headlineSize", "label": "Headline size", "type": "range", "group": "type", "min": 64, "max": 190, "step": 2, "unit": "px" },
+    { "prop": "spacing", "label": "Section spacing", "type": "range", "group": "layout", "min": 40, "max": 180, "step": 4, "unit": "px" },
+    { "prop": "radius", "label": "Arch", "type": "range", "group": "surface", "min": 0, "max": 320, "step": 5, "unit": "px" }
+  ]
+}

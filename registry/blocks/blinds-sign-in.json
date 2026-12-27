@@ -1,0 +1,22 @@
+{
+  "name": "Blinds Sign-in",
+  "kind": "authentication",
+  "description": "A sign-in form beside a window at dusk. The blinds close while you type your password, and open if you show it.",
+  "tags": ["login", "auth", "form", "validation", "illustration"],
+  "tech": ["react", "css", "svg"],
+  "effects": ["press", "3d"],
+  "layout": "fill",
+  "a11y": "Labelled fields, errors tied to their inputs, and focus moves to the first problem. The window is decorative.",
+  "controls": [
+    { "prop": "heading", "label": "Heading", "type": "text", "group": "content" },
+    { "prop": "action", "label": "Action", "type": "text", "group": "content" },
+    { "prop": "accent", "label": "Accent", "type": "color", "group": "color" },
+    { "prop": "paper", "label": "Wall", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "sky", "label": "Sky", "type": "color", "group": "color" },
+    { "prop": "dusk", "label": "Dusk", "type": "color", "group": "color" },
+    { "prop": "slats", "label": "Slats", "type": "range", "group": "layout", "min": 5, "max": 32, "step": 1 },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 0, "max": 28, "step": 1, "unit": "px" },
+    { "prop": "duration", "label": "Closing time", "type": "range", "group": "motion", "min": 100, "max": 1400, "step": 20, "unit": "ms" }
+  ]
+}

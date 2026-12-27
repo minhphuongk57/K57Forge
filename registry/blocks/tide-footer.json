@@ -1,0 +1,22 @@
+{
+  "name": "Tide Footer",
+  "kind": "footer",
+  "description": "A footer with a half-sunk wordmark. The letters surface around the pointer like a passing swell.",
+  "tags": ["footer", "wordmark", "links", "proximity"],
+  "tech": ["react", "css"],
+  "effects": ["cursor"],
+  "layout": "fill",
+  "stage": "dark",
+  "poster": "wave",
+  "a11y": "Link groups are labelled navs. The wordmark is read as one word.",
+  "controls": [
+    { "prop": "wordmark", "label": "Wordmark", "type": "text", "group": "content" },
+    { "prop": "note", "label": "Note", "type": "text", "group": "content" },
+    { "prop": "water", "label": "Water", "type": "color", "group": "color" },
+    { "prop": "letters", "label": "Letters", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Links", "type": "color", "group": "color" },
+    { "prop": "swell", "label": "Swell", "type": "range", "group": "motion", "min": 0, "max": 0.8, "step": 0.02 },
+    { "prop": "spread", "label": "Swell width", "type": "range", "group": "motion", "min": 0.5, "max": 5, "step": 0.1 },
+    { "prop": "duration", "label": "Settle time", "type": "range", "group": "motion", "min": 100, "max": 2000, "step": 20, "unit": "ms" }
+  ]
+}

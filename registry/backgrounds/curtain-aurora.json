@@ -1,0 +1,21 @@
+{
+  "name": "Curtain Aurora",
+  "kind": "aurora",
+  "description": "Northern lights with real curtains: rays rise from a moving lower edge and thin out with height.",
+  "tags": ["aurora", "shader", "night", "sky", "webgl"],
+  "tech": ["react", "webgl"],
+  "effects": ["ambient", "cursor"],
+  "layout": "fill",
+  "stage": "dark",
+  "featured": true,
+  "a11y": "Decorative and hidden from assistive technology. Holds a single frame with reduced motion.",
+  "controls": [
+    { "prop": "low", "label": "Lower edge", "type": "color", "group": "color" },
+    { "prop": "high", "label": "Upper rays", "type": "color", "group": "color" },
+    { "prop": "night", "label": "Sky", "type": "color", "group": "color" },
+    { "prop": "folds", "label": "Folds", "type": "range", "group": "surface", "min": 1, "max": 14, "step": 0.5 },
+    { "prop": "height", "label": "Ray height", "type": "range", "group": "layout", "min": 0.2, "max": 1.4, "step": 0.02 },
+    { "prop": "brightness", "label": "Brightness", "type": "range", "group": "surface", "min": 0.2, "max": 2.4, "step": 0.05 },
+    { "prop": "speed", "label": "Speed", "type": "range", "group": "motion", "min": 0, "max": 6, "step": 0.1 }
+  ]
+}

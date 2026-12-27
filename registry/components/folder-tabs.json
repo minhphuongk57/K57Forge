@@ -1,0 +1,19 @@
+{
+  "name": "Folder Tabs",
+  "kind": "tabs",
+  "description": "Tabs cut like a manila folder. The active tab is part of the sheet, and its curved cut-out slides between labels.",
+  "tags": ["tabs", "navigation", "folder", "layout animation"],
+  "tech": ["react", "motion"],
+  "effects": ["press"],
+  "backdrop": "#8fa9a3",
+  "a11y": "Full tablist pattern with roving focus: arrow keys, Home and End move between tabs.",
+  "controls": [
+    { "prop": "paper", "label": "Sheet", "type": "color", "group": "color" },
+    { "prop": "back", "label": "Folder", "type": "color", "group": "color" },
+    { "prop": "ink", "label": "Ink", "type": "color", "group": "color" },
+    { "prop": "accent", "label": "Heading", "type": "color", "group": "color" },
+    { "prop": "width", "label": "Width", "type": "range", "group": "layout", "min": 340, "max": 800, "step": 10, "unit": "px" },
+    { "prop": "radius", "label": "Radius", "type": "range", "group": "surface", "min": 4, "max": 22, "step": 1, "unit": "px" },
+    { "prop": "stiffness", "label": "Stiffness", "type": "range", "group": "motion", "min": 80, "max": 900, "step": 10 }
+  ]
+}
