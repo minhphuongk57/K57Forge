@@ -12,7 +12,7 @@ function watch(page: Page) {
 const frame = (page: Page) => page.frameLocator("iframe");
 
 for (const path of ["/", "/library", "/library/heat-plate", "/studio/peel-card", "/docs/start", "/docs/licences"]) {
-  for (const width of [390, 1366, 1920]) {
+  for (const width of [320, 360, 390, 1366, 1920]) {
     test(`${path} at ${width}px has no errors and no sideways scroll`, async ({ page }) => {
       const errors = watch(page);
       await page.setViewportSize({ width, height: 900 });
@@ -41,8 +41,11 @@ test("library: search, filters, shareable address and empty state", async ({ pag
   await page.goto("/library");
   const cards = page.locator("article");
   await expect(cards).toHaveCount(registry.length);
-  await page.waitForLoadState("networkidle");
-  await page.keyboard.press("/");
+  // The shortcut works once the page has hydrated.
+  await expect(async () => {
+    await page.keyboard.press("/");
+    await expect(page.locator("input[type=search]").first()).toBeFocused({ timeout: 500 });
+  }).toPass();
   await page.keyboard.type("marquee");
   await expect(page).toHaveURL(/q=marquee/);
   await expect(cards.first()).toContainText("Momentum Marquee");
@@ -154,8 +157,10 @@ for (const slug of ["peel-card", "folder-tabs", "matcap-knot", "curtain-aurora"]
 
 test("command palette: open, search, choose with the keyboard", async ({ page }) => {
   await page.goto("/");
-  await page.waitForLoadState("networkidle");
-  await page.keyboard.press("Control+k");
+  await expect(async () => {
+    await page.keyboard.press("Control+k");
+    await expect(page.getByRole("combobox")).toBeVisible({ timeout: 500 });
+  }).toPass();
   await page.keyboard.type("cloth");
   await expect(page.getByRole("option").first()).toContainText("Cloth Flag");
   await page.keyboard.press("Enter");

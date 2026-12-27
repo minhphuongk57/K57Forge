@@ -7,11 +7,11 @@ import { ThemeToggle } from "./theme-toggle";
 export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 bg-bg">
-      <div className="flex h-14 items-center gap-x-4 px-4 md:gap-x-8 md:px-8">
-        <Link href="/" className="display hammer text-xl [--w:100%]">
+      <div className="flex h-14 items-center gap-x-3 px-4 sm:gap-x-4 md:gap-x-8 md:px-8">
+        <Link href="/" className="display hammer text-lg sm:text-xl [--w:100%]">
           K57Forge
         </Link>
-        <nav aria-label="Main" className="flex h-full items-center gap-4 text-[15px] font-medium md:gap-6">
+        <nav aria-label="Main" className="flex h-full items-center gap-3 text-[15px] sm:gap-4 font-medium md:gap-6">
           <NavLink href="/library">Library</NavLink>
           <NavLink href="/studio/magnetic-button" base="/studio">
             Studio
@@ -20,7 +20,7 @@ export function SiteHeader() {
             Docs
           </NavLink>
         </nav>
-        <div className="ml-auto flex items-center gap-1 md:gap-2">
+        <div className="-mr-2 ml-auto flex items-center sm:mr-0 sm:gap-1 md:gap-2">
           <PaletteButton />
           <ThemeToggle />
           <a href={site.repository} aria-label="K57Forge on GitHub" className="hidden size-9 place-items-center hover:bg-surface sm:grid">
